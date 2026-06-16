@@ -1,0 +1,32 @@
+# OceanLabz ESP32 Board - Arduino build artifacts
+*.ino.bin
+*.ino.bootloader.bin
+*.ino.partitions.bin
+*.elf
+*.map
+*.hex
+*.eep
+
+# Arduino IDE / Arduino CLI
+build/
+sketch/
+arduino_build_*/
+
+# PlatformIO
+.pio/
+.vscode/.browse.c_cpp.db*
+
+# VS Code
+.vscode/*.log
+.vscode/ipch/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
